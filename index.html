@@ -56,7 +56,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="preload" href="assets/fonts/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261202">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261203">
 
   <script type="application/ld+json">
   {
@@ -210,50 +210,35 @@
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="hero-id">
-            <img class="hero-photo" src="assets/img/mary-rose-obsuna-400.jpg?v=2" width="400" height="400" fetchpriority="high" alt="Portrait of Mary Rose Obsuna, Digital Productivity VA from Buhi, Camarines Sur, Philippines">
-            <div>
-              <p class="hello">Hello, I&rsquo;m</p>
-              <h1 class="name">Mary Rose Obsuna</h1>
-            </div>
+    <!-- HERO: building photo, dark blue panel, orbit of services -->
+    <section class="hero hb">
+      <div class="hb-panel">
+        <div class="hb-copy">
+          <p class="hb-eyebrow hx-fade" style="--d:.05s">Hi, I&rsquo;m Mary Rose Obsuna &middot; Digital Productivity VA</p>
+          <h1 class="hb-title" aria-label="Organized days. Clean data. Reliable results.">
+            <span class="hx-line"><span>Organized days.</span></span>
+            <span class="hx-line"><span>Clean data.</span></span>
+            <span class="hx-line"><span class="hb-accent">Reliable results.</span></span>
+          </h1>
+          <p class="hb-lead hx-fade" style="--d:.7s">I don&rsquo;t aim to impress with complexity. I aim to earn trust through results. Hand me the admin, the inbox, the spreadsheets and the schedule, and I will keep your day running smoothly.</p>
+          <div class="hb-cta hx-fade" style="--d:.85s">
+            <button class="btn btn-brown" type="button" data-open-popup>Message me</button>
+            <a class="btn btn-white" href="#projects">See my work</a>
           </div>
-          <p class="role-banner">Digital Productivity Enthusiast</p>
-          <p class="hero-text">I don&rsquo;t aim to impress with complexity. I aim to earn trust through results. Hand me the admin, the inbox, the spreadsheets and the schedule, and I will keep your day running smoothly.</p>
-          <ul class="hero-list">
-            <li>Executive &amp; Admin Support</li>
-            <li>Calendar &amp; Email Management</li>
-            <li>Travel &amp; Booking Management</li>
-            <li>Records, Data Entry &amp; CRM</li>
-            <li>Reports, Presentations &amp; Research</li>
-            <li>Customer &amp; Team Coordination</li>
-          </ul>
-          <h2 class="hero-callout">Don&rsquo;t Miss Your Chance to Get Reliable VA Help</h2>
-          <p class="hero-cta-title">Message me now &#128188;</p>
-          <div class="hero-actions">
-            <a class="btn btn-blue" href="tel:+639510854202"><strong>CALL ME</strong> +63 951 085 4202</a>
-            <button class="btn btn-white" type="button" data-open-popup>SEND A MESSAGE</button>
-          </div>
+          <p class="hb-note hx-fade" style="--d:1s">Don&rsquo;t miss your chance to get reliable VA help &#128188;</p>
         </div>
-        <form class="hero-form va-form" novalidate>
-          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <input name="name" type="text" placeholder="Your Name" aria-label="Your name" autocomplete="name" required>
-          <input name="email" type="email" placeholder="Email Address" aria-label="Email address" autocomplete="email" required>
-          <select name="topic" aria-label="What do you need help with?">
-            <option>Virtual Assistant</option>
-            <option>Virtual Admin Assistant</option>
-            <option>Project-based</option>
-            <option>Data Management</option>
-            <option>Others</option>
-          </select>
-          <input name="other" type="text" class="other-field" placeholder="Please tell me what you need" aria-label="Other, please specify" hidden>
-          <textarea name="message" rows="4" placeholder="Your Message" aria-label="Your message" required></textarea>
-          <button class="btn btn-blue btn-block" type="submit">SUBMIT</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="hb-visual hx-fade" style="--d:.3s" aria-hidden="true">
+          <span class="hb-ring hb-r1"></span>
+          <span class="hb-ring hb-r2"></span>
+          <img class="hb-disc" src="assets/img/mary-rose-obsuna.jpg?v=2" width="800" height="800" alt="">
+          <span class="hb-chip c1">Everything in one place</span>
+          <span class="hb-chip c2">Admin support</span>
+          <span class="hb-chip c3">Calendar &amp; email</span>
+          <span class="hb-chip c4">Data entry &amp; CRM</span>
+          <span class="hb-chip c5">Reports &amp; research</span>
+          <span class="hb-chip c6">Travel &amp; booking</span>
+          <span class="hb-chip c7">Team coordination</span>
+        </div>
       </div>
     </section>
 
@@ -826,6 +811,6 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js?v=20261202"></script>
+  <script src="assets/js/main.js?v=20261203"></script>
 </body>
 </html>

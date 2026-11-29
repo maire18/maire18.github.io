@@ -370,3 +370,43 @@ body { position: relative; }
 .modal-call-icon { display: grid; place-items: center; width: 48px; height: 48px; background: #fff; color: var(--brown); flex: none; }
 @media (max-width: 560px) { .modal-badge { display: none; } }
 body.modal-open { overflow: hidden; }
+
+/* ---------- Front page: building photo, dark blue panel, services orbiting the portrait ---------- */
+.hero.hb { padding: 30px; background: #0D2C4D url("../img/hero-building.jpg?v=1") center / cover no-repeat; }
+.hb-panel { display: grid; gap: 40px; align-items: center; min-height: 640px; padding: 56px 28px; background: rgba(13, 38, 70, .88); color: #fff; }
+@media (min-width: 980px) { .hb-panel { grid-template-columns: 1.1fr 1fr; padding: 72px 6vw; } }
+.hb-eyebrow { font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
+.hb-title { margin: 22px 0 26px; font-family: var(--sans); font-weight: 700; font-size: clamp(40px, 5.4vw, 78px); line-height: 1.08; letter-spacing: -.02em; color: #fff; text-transform: none; }
+.hb-accent { color: #E2A66C; }
+.hb-lead { max-width: 36em; font-size: 18px; line-height: 1.75; color: rgba(255, 255, 255, .92); }
+.hb-cta { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 34px; }
+.hb-cta .btn { min-width: 190px; min-height: 58px; font-size: 15px; font-weight: 700; letter-spacing: .12em; }
+.hb-cta .btn-white { border-color: #fff; color: var(--ink); background: #fff; }
+.hb-cta .btn-white:hover { background: #fff; color: var(--blue); filter: none; }
+.hb-note { margin-top: 22px; font-size: 15px; color: rgba(255, 255, 255, .85); }
+
+.hb-visual { position: relative; width: min(560px, 100%); aspect-ratio: 1; justify-self: center; }
+.hb-ring { position: absolute; border-radius: 50%; border: 1.5px dashed rgba(255, 255, 255, .35); }
+.hb-r1 { inset: 6%; animation: spin 70s linear infinite; }
+.hb-r2 { inset: -4%; border-color: rgba(255, 255, 255, .22); animation: spin 90s linear infinite reverse; }
+.hb-disc { position: absolute; inset: 18%; width: 64%; height: 64%; border-radius: 50%; object-fit: cover; border: 6px solid rgba(255, 255, 255, .9); box-shadow: 0 30px 70px rgba(0, 0, 0, .45); animation: hx-float 6.5s ease-in-out infinite; }
+.hb-chip { position: absolute; padding: 10px 16px; background: #fff; color: #0D2C4D; font-size: 14px; font-weight: 600; white-space: nowrap; box-shadow: 0 10px 26px rgba(0, 0, 0, .25); animation: hx-float 5.5s ease-in-out infinite; }
+.hb-chip.c1 { top: 4%; left: 8%; animation-delay: .2s; }
+.hb-chip.c2 { top: 2%; right: 0; animation-delay: 1s; }
+.hb-chip.c3 { top: 44%; left: -6%; animation-delay: 1.6s; }
+.hb-chip.c4 { top: 46%; right: -6%; animation-delay: .6s; }
+.hb-chip.c5 { bottom: 10%; left: 2%; animation-delay: 2.2s; }
+.hb-chip.c6 { bottom: 12%; right: 0; animation-delay: 1.3s; }
+.hb-chip.c7 { bottom: -2%; left: 32%; animation-delay: .9s; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (max-width: 979px) { .hero.hb { padding: 12px; } .hb-panel { min-height: 0; } .hb-visual { width: min(420px, 100%); margin-top: 10px; } .hb-chip { font-size: 12px; padding: 7px 10px; } }
+@media (max-width: 480px) { .hb-chip.c3, .hb-chip.c4 { display: none; } }
+@media (prefers-reduced-motion: reduce) { .hb-ring, .hb-disc, .hb-chip { animation: none; } }
+.hx-line { display: block; overflow: hidden; padding-bottom: .06em; }
+.hx-line > span { display: inline-block; transform: translateY(110%); animation: hx-rise 1s cubic-bezier(.22, .8, .24, 1) forwards; }
+.hx-line:nth-child(1) > span { animation-delay: .15s; } .hx-line:nth-child(2) > span { animation-delay: .3s; } .hx-line:nth-child(3) > span { animation-delay: .45s; }
+.hx-fade { opacity: 0; animation: hx-fade-up .9s cubic-bezier(.22, .8, .24, 1) forwards; animation-delay: var(--d, .6s); }
+@keyframes hx-rise { to { transform: none; } }
+@keyframes hx-fade-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes hx-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -12px; } }
+@media (prefers-reduced-motion: reduce) { .hx-fade { opacity: 1; } .hx-line > span { transform: none; } }
