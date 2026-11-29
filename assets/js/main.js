@@ -181,7 +181,8 @@
       state.open = folder;
       folder.querySelector('.folder-btn').setAttribute('aria-expanded', 'true');
       panelTitle.textContent = folder.querySelector('.folder-name').textContent;
-      panelCount.textContent = folder.querySelector('.folder-count').textContent;
+      var countEl = folder.querySelector('.folder-count');
+      panelCount.textContent = countEl ? countEl.textContent : '';
       fillBody(folder);
       panel.hidden = false;
       // Replay the opening animation when switching between folders
