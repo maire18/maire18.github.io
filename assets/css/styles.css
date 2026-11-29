@@ -98,7 +98,7 @@ h1, h2, h3, p, ul, ol, dl, figure { margin: 0; }
 .btn[disabled] { opacity: .7; cursor: progress; }
 
 /* ---------- Hero: cozy virtual-assistant office ---------- */
-.hero { position: relative; overflow: hidden; padding: 56px 0 64px; background: linear-gradient(90deg, rgba(255, 255, 255, .93) 0%, rgba(255, 255, 255, .82) 50%, rgba(255, 255, 255, .22) 100%), url("../img/hero-office.jpg?v=1") center / cover no-repeat, #fff; }
+.hero { position: relative; overflow: hidden; padding: 56px 0 64px; background: linear-gradient(90deg, rgba(255, 255, 255, .93) 0%, rgba(255, 255, 255, .82) 50%, rgba(255, 255, 255, .22) 100%), url("../img/hero-office.jpg?v=2") center / cover no-repeat, #fff; }
 .hero-grid { position: relative; z-index: 1; display: grid; gap: 40px; align-items: center; color: var(--ink); }
 @media (min-width: 900px) { .hero-grid { grid-template-columns: 1.2fr 1fr; gap: 56px; } .hero { padding: 80px 0 88px; } }
 .hero-id { display: flex; align-items: center; gap: 18px; }
