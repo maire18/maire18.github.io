@@ -479,3 +479,36 @@ html { scroll-padding-top: var(--head-h); }
 .btn-brown:hover, .btn-blue:hover { filter: none; background: #4B540B; border-color: #4B540B; }
 .site-header { border-bottom: 3px solid transparent; border-image: linear-gradient(90deg, #2F9BF7, #A3AE2C) 1; }
 .btn { letter-spacing: .1em; font-weight: 700; }
+/* ================= Page backgrounds like Mairetini: beige and white sections, thin-bordered white cards, navy contact panel ================= */
+body { background: #fff; }
+body::before, body::after { display: none; }
+.section { background: #fff; }
+.section-alt { background: #F4F1EA; }
+.section + .section { border-top: 0; }
+.eyebrow { color: #1D6FC4; font-size: 12.5px; letter-spacing: .14em; }
+.section-title { color: var(--blue); }
+
+/* cards: white, thin beige border, no lift */
+.card, .tool-card, .panel, .facts, .browser, .folder-panel, .contact-list { background: #fff; border: 1px solid var(--line); box-shadow: none; }
+.section-alt .card, .section-alt .tool-card, .section-alt .panel, .section-alt .browser { background: #fff; }
+.tool-card:hover, .card:hover { transform: none; box-shadow: 0 10px 30px rgba(11, 27, 63, .08); }
+.chips li, .tool-level { background: #F4F1EA; }
+.folder-files li { background: #F4F1EA; border-color: var(--line); }
+.facts { background: #fff; }
+
+/* contact: calm solid navy panel with the white form inside */
+#contact .contact-grid { padding: clamp(14px, 3vh, 48px) clamp(20px, 4vw, 52px); background: var(--blue); color: #fff; }
+#contact .contact-info .lead { color: #fff; }
+#contact .contact-list { background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .18); }
+#contact .contact-list li { border-bottom-color: rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .9); }
+#contact .contact-list .label { color: rgba(255, 255, 255, .65); }
+#contact .contact-list a { color: #fff; }
+#contact .contact-list a:hover { color: #A3AE2C; }
+#contact .profile-link { background: #fff; color: var(--ink); }
+#contact .contact-form { background: #fff; border: 1px solid var(--line); color: var(--ink); }
+
+/* beige footer */
+.site-footer { background: #F4F1EA; color: var(--muted); border-top: 1px solid var(--line); }
+.site-footer a { color: var(--blue); }
+.site-footer a:hover { color: var(--brown); }
+@media (min-width: 900px) and (min-height: 560px) { #contact { padding-top: clamp(14px, 3vh, 48px); padding-bottom: clamp(14px, 3vh, 48px); } #contact .section-title { margin-bottom: clamp(10px, 2vh, 28px); } }
