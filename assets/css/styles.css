@@ -266,7 +266,7 @@ body { position: relative; }
 .sample-link:hover .browser { border-color: var(--blue); box-shadow: var(--shadow); transform: translateY(-4px); }
 .browser-bar { display: flex; align-items: center; gap: 7px; padding: 0 14px; height: 44px; background: var(--cream); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 .browser-bar i { width: 10px; height: 10px; background: #D3CBBE; flex: none; }
-.browser-bar span { margin-left: 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.browser-bar span { margin-left: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .browser img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; transition: transform .5s ease; }
 .sample-link:hover .browser img { transform: scale(1.03); }
 .sample-info { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; padding: 16px 2px 0; flex: 1; }
