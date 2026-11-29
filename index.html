@@ -54,8 +54,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261201">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261131">
 
   <script type="application/ld+json">
   {
@@ -173,6 +174,18 @@
 
   <a class="skip" href="#main">Skip to content</a>
 
+  <!-- Top info bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <p>Mary Rose Obsuna <span>Digital Productivity VA</span></p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><a href="tel:+639510854202">+63 951 085 4202</a></li>
+        <li><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Buhi, Camarines Sur, Philippines</li>
+        <li>Open to remote work</li>
+      </ul>
+    </div>
+  </div>
+
   <header class="site-header" id="top">
     <div class="container nav">
       <a class="brand" href="#top" aria-label="Mary Rose Obsuna, back to top">
@@ -186,33 +199,61 @@
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#skills">Skills</a>
+        <a href="#tools">Tools</a>
         <a href="#projects">Work</a>
+        <a href="#credentials">Education</a>
         <a href="#contact">Contact</a>
+        <a class="nav-phone" href="tel:+639510854202">+63 951 085 4202</a>
         <button class="btn btn-brown btn-small" type="button" data-open-popup>Message me</button>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO (magazine-style front) -->
-    <section class="hero mag">
-      <div class="container mag-grid">
-        <div class="mag-copy">
-          <p class="mag-kicker hx-fade" style="--d:.05s"><span>Portfolio</span>Digital Productivity VA &middot; Buhi, Philippines</p>
-          <h1 class="mag-name hx-fade" style="--d:.15s">Mary Rose <em>Obsuna</em></h1>
-          <p class="mag-deck hx-fade" style="--d:.3s">Digital Productivity Enthusiast</p>
-          <hr class="mag-rule">
-          <p class="mag-lead hx-fade" style="--d:.45s">I don&rsquo;t aim to impress with complexity. I aim to earn trust through results. Hand me the admin, the inbox, the spreadsheets and the schedule, and I will keep your day running smoothly.</p>
-          <div class="mag-cta hx-fade" style="--d:.6s">
-            <button class="btn btn-blue" type="button" data-open-popup>Message me <span aria-hidden="true">&rarr;</span></button>
-            <a class="btn btn-white" href="#projects">See my work</a>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-id">
+            <img class="hero-photo" src="assets/img/mary-rose-obsuna-400.jpg?v=2" width="400" height="400" fetchpriority="high" alt="Portrait of Mary Rose Obsuna, Digital Productivity VA from Buhi, Camarines Sur, Philippines">
+            <div>
+              <p class="hello">Hello, I&rsquo;m</p>
+              <h1 class="name">Mary Rose Obsuna</h1>
+            </div>
           </div>
-          <p class="mag-pull hx-fade" style="--d:.75s">Don&rsquo;t miss your chance to get reliable VA help. &#128188;</p>
+          <p class="role-banner">Digital Productivity Enthusiast</p>
+          <p class="hero-text">I don&rsquo;t aim to impress with complexity. I aim to earn trust through results. Hand me the admin, the inbox, the spreadsheets and the schedule, and I will keep your day running smoothly.</p>
+          <ul class="hero-list">
+            <li>Executive &amp; Admin Support</li>
+            <li>Calendar &amp; Email Management</li>
+            <li>Travel &amp; Booking Management</li>
+            <li>Records, Data Entry &amp; CRM</li>
+            <li>Reports, Presentations &amp; Research</li>
+            <li>Customer &amp; Team Coordination</li>
+          </ul>
+          <h2 class="hero-callout">Don&rsquo;t Miss Your Chance to Get Reliable VA Help</h2>
+          <p class="hero-cta-title">Message me now &#128188;</p>
+          <div class="hero-actions">
+            <a class="btn btn-blue" href="tel:+639510854202"><strong>CALL ME</strong> +63 951 085 4202</a>
+            <button class="btn btn-white" type="button" data-open-popup>SEND A MESSAGE</button>
+          </div>
         </div>
-        <figure class="mag-figure hx-fade" style="--d:.2s">
-          <img src="assets/img/mary-rose-obsuna-portrait.jpg?v=2" width="800" height="1000" fetchpriority="high" alt="Portrait of Mary Rose Obsuna, Digital Productivity VA from Buhi, Camarines Sur, Philippines">
-          <figcaption><span>Mary Rose Obsuna</span><span>Open to remote work</span></figcaption>
-        </figure>
+        <form class="hero-form va-form" novalidate>
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input name="name" type="text" placeholder="Your Name" aria-label="Your name" autocomplete="name" required>
+          <input name="email" type="email" placeholder="Email Address" aria-label="Email address" autocomplete="email" required>
+          <select name="topic" aria-label="What do you need help with?">
+            <option>Virtual Assistant</option>
+            <option>Virtual Admin Assistant</option>
+            <option>Project-based</option>
+            <option>Data Management</option>
+            <option>Others</option>
+          </select>
+          <input name="other" type="text" class="other-field" placeholder="Please tell me what you need" aria-label="Other, please specify" hidden>
+          <textarea name="message" rows="4" placeholder="Your Message" aria-label="Your message" required></textarea>
+          <button class="btn btn-blue btn-block" type="submit">SUBMIT</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
 
@@ -225,6 +266,16 @@
           <li>Accurate Work</li>
           <li>Clear Communication</li>
         </ul>
+        <div class="quick-actions">
+          <button class="btn btn-blue" type="button" data-open-popup>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zM5 9h14v11H5z"/></svg>
+            BOOK AN APPOINTMENT
+          </button>
+          <a class="btn btn-brown" href="tel:+639510854202">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            +63 951 085 4202
+          </a>
+        </div>
       </div>
     </div>
 
@@ -775,6 +826,6 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js?v=20261201"></script>
+  <script src="assets/js/main.js?v=20261131"></script>
 </body>
 </html>
