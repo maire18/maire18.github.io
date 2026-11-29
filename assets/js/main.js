@@ -305,7 +305,7 @@
       // Bots fill the hidden field; quietly pretend it worked.
       if (el._honey && el._honey.value) {
         form.reset();
-        setStatus('Thank you! Your message has been sent.', 'success');
+        setStatus('Thank you! Your message has been sent. I will reply within 1 business day.', 'success');
         return;
       }
 
@@ -352,7 +352,7 @@
           if (String(data.success) === 'true') {
             form.reset();
             syncOther();
-            setStatus('Thank you, ' + name + '! Your message has been sent. I will reply to ' + email + ' soon.', 'success');
+            setStatus('Thank you, ' + name + '! Your message has been sent. I will reply within 1 business day.', 'success');
             track('generate_lead', { form_id: form.id || (inModal ? 'popup-form' : 'hero-form'), lead_topic: topicLabel });
             if (inModal) setTimeout(function () { closeModal(); setStatus(''); }, 3500);
           } else if (!WEB3FORMS_KEY && /activat/i.test(data.message || '')) {
