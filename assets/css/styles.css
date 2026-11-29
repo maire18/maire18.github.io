@@ -863,5 +863,5 @@ body::before, body::after { display: none; }
 .svc-card p { color: #2F3540; font-weight: 500; }
 
 /* Front page background like mairetini.online: skyscraper photo with a light tint, see-through navy panel */
-.hero.hb { background: linear-gradient(rgba(20, 24, 28, .10), rgba(20, 24, 28, .10)), url("../img/hero-mairetini.jpg?v=1") center 50% / cover no-repeat, #0A3256; }
+.hero.hb { background: linear-gradient(rgba(20, 24, 28, .10), rgba(20, 24, 28, .10)), url("../img/hero-mairetini.jpg?v=2") center 60% / cover no-repeat, #0A3256; }
 .hb-panel { background: rgba(11, 27, 63, .78); }
