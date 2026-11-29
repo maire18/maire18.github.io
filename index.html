@@ -56,7 +56,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="preload" href="assets/fonts/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261213">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261214">
 
   <script type="application/ld+json">
   {
@@ -275,7 +275,6 @@
     <!-- ABOUT -->
     <section class="section" id="about">
       <div class="container">
-        <p class="eyebrow">01 / 07  &middot;  About</p>
         <h2 class="section-title">About</h2>
         <div class="about-grid">
           <div class="about-text">
@@ -303,7 +302,6 @@
     <!-- SERVICES -->
     <section class="section section-alt" id="services">
       <div class="container">
-        <p class="eyebrow">02 / 07  &middot;  Services</p>
         <h2 class="section-title">What You Can Count On Me For</h2>
         <p class="section-intro">Click a folder to see what each service covers.</p>
         <div class="folder-grid folder-grid--services">
@@ -385,7 +383,6 @@
     <!-- SKILLS -->
     <section class="section" id="skills">
       <div class="container">
-        <p class="eyebrow">03 / 07  &middot;  Skills</p>
         <h2 class="section-title">Skills</h2>
         <p class="section-intro">Click a folder to open it and see the skills inside.</p>
         <div class="folder-grid folder-grid--skills">
@@ -523,7 +520,6 @@
     <!-- TOOLS -->
     <section class="section section-alt" id="tools">
       <div class="container">
-        <p class="eyebrow">04 / 07  &middot;  Tools</p>
         <h2 class="section-title">Tools</h2>
         <p class="section-intro">The apps I use every day, grouped by what they are for.</p>
         <div class="tool-cards">
@@ -578,7 +574,6 @@
     <!-- PROJECTS -->
     <section class="section" id="projects">
       <div class="container">
-        <p class="eyebrow">05 / 07  &middot;  Work</p>
         <h2 class="section-title">Work</h2>
         <p class="section-intro">Concept previews of the work I can do for you. Click a sample to open it.</p>
         <div class="sample-grid">
@@ -661,7 +656,6 @@
     <!-- EDUCATION + CREDENTIALS -->
     <section class="section section-alt" id="credentials">
       <div class="container">
-        <p class="eyebrow">06 / 07  &middot;  Education</p>
         <div class="two-col">
           <div>
             <h2 class="section-title">Education</h2>
@@ -691,7 +685,6 @@
     <!-- CONTACT -->
     <section class="section" id="contact">
       <div class="container">
-        <p class="eyebrow">07 / 07  &middot;  Contact</p>
         <h2 class="section-title">Contact</h2>
         <div class="contact-grid">
           <div class="contact-info">
@@ -775,44 +768,44 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
       </div>
-      <div class="modal-body">
-        <form class="modal-form va-form" novalidate>
-          <p class="modal-lead">I&rsquo;m ready to help with your admin and virtual assistant needs. Message me now &#128188; and I&rsquo;ll get back to you quickly.</p>
+      <div class="modal-body pf">
+        <form class="pf-form va-form" novalidate>
+          <p class="pf-step">Send me a message</p>
+          <p class="pf-lead">I&rsquo;m ready to help with your admin and virtual assistant needs. Fill in the form and I&rsquo;ll get back to you quickly. &#128188;</p>
           <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <input name="name" type="text" placeholder="Your Name" aria-label="Your name" autocomplete="name" required>
-          <input name="email" type="email" placeholder="Email Address" aria-label="Email address" autocomplete="email" required>
-          <select name="topic" aria-label="What do you need help with?">
-            <option>Virtual Assistant</option>
-            <option>Virtual Admin Assistant</option>
-            <option>Project-based</option>
-            <option>Data Management</option>
-            <option>Others</option>
-          </select>
-          <input name="other" type="text" class="other-field" placeholder="Please tell me what you need" aria-label="Other, please specify" hidden>
-          <textarea name="message" rows="4" placeholder="Your Message" aria-label="Your message" required></textarea>
-          <button class="btn btn-blue btn-block" type="submit">SUBMIT</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-          <p class="modal-note">Your information is 100% private and confidential</p>
-        </form>
-        <div class="modal-side">
-          <div class="pop-talk">
-            <p class="pop-talk-title">Let&rsquo;s talk about your workload</p>
-            <p class="pop-talk-text">Tell me what you need help with and I&rsquo;ll reply with how I can support you. No pressure at all.</p>
-            <img src="assets/img/popup-coffee.jpg?v=1" width="1200" height="800" loading="lazy" alt="Two colleagues clinking coffee cups">
+          <div class="pf-row">
+            <label class="pf-field"><span>Your name</span><input name="name" type="text" autocomplete="name" required></label>
+            <label class="pf-field"><span>Your email</span><input name="email" type="email" placeholder="you@example.com" autocomplete="email" required></label>
           </div>
-          <a class="modal-call" href="tel:+639510854202">
-            <span class="modal-call-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
-            <span><strong>Message Me Anytime</strong>+63 951 085 4202</span>
-          </a>
-          <a class="modal-mail" href="mailto:mairrmdd@gmail.com">
-            <span class="modal-call-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H19.6zM4 9.1V17h16V9.1l-8 5.5z"/></svg></span>
-            <span><strong>Email Me</strong>mairrmdd@gmail.com</span>
-          </a>
+          <label class="pf-field"><span>What do you need help with?</span>
+            <select name="topic">
+              <option>Virtual Assistant</option>
+              <option>Virtual Admin Assistant</option>
+              <option>Project-based</option>
+              <option>Data Management</option>
+              <option>Others</option>
+            </select>
+          </label>
+          <label class="pf-field other-field" hidden><span>Please specify</span><input name="other" type="text" placeholder="Tell me what you need"></label>
+          <label class="pf-field"><span>Message</span><textarea name="message" rows="4" placeholder="Tell me a little about the work&hellip;" required></textarea></label>
+          <button class="btn btn-blue btn-block" type="submit">SEND MESSAGE</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="pf-note">Your information is 100% private and confidential.</p>
+        </form>
+        <div class="pf-side">
+          <p class="pf-side-title">Let&rsquo;s talk about your workload</p>
+          <p class="pf-side-text">Tell me what you need help with and I&rsquo;ll reply with how I can support you. No pressure at all.</p>
+          <img src="assets/img/popup-coffee.jpg?v=1" width="1200" height="800" alt="Two colleagues clinking coffee cups">
+          <p class="pf-direct">Prefer to reach out directly?</p>
+          <div class="pf-contacts">
+            <a class="pf-contact" href="tel:+639510854202"><span class="pf-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><span><small>Message me anytime</small>+63 951 085 4202</span></a>
+            <a class="pf-contact" href="mailto:mairrmdd@gmail.com"><span class="pf-ic pf-ic-mail"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H19.6zM4 9.1V17h16V9.1l-8 5.5z"/></svg></span><span><small>Email me</small>mairrmdd@gmail.com</span></a>
+          </div>
         </div>
       </div>
     </div>
   </div>
 
-  <script src="assets/js/main.js?v=20261213"></script>
+  <script src="assets/js/main.js?v=20261214"></script>
 </body>
 </html>
