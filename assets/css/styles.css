@@ -512,3 +512,12 @@ body::before, body::after { display: none; }
 .site-footer a { color: var(--blue); }
 .site-footer a:hover { color: var(--brown); }
 @media (min-width: 900px) and (min-height: 560px) { #contact { padding-top: clamp(14px, 3vh, 48px); padding-bottom: clamp(14px, 3vh, 48px); } #contact .section-title { margin-bottom: clamp(10px, 2vh, 28px); } }
+
+/* Pop-up right side: navy panel with a photo, like Mairetini's contact section */
+.modal-side { background: var(--blue); }
+.pop-talk { flex: 1; display: flex; flex-direction: column; padding: 28px 28px 24px; color: #fff; }
+.pop-talk-title { font-size: clamp(24px, 2.6vw, 34px); font-weight: 700; line-height: 1.15; letter-spacing: -.01em; }
+.pop-talk-text { margin-top: 12px; font-size: 15.5px; line-height: 1.6; color: rgba(255, 255, 255, .88); }
+.pop-talk img { flex: 1; width: 100%; min-height: 180px; max-height: 360px; margin-top: 20px; object-fit: cover; }
+.modal-call { background: var(--brown); }
+@media (max-width: 819px) { .pop-talk { display: none; } }
