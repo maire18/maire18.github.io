@@ -397,4 +397,36 @@
     else if (href.indexOf('samples/') === 0) track('sample_view', { sample_name: href.split('/').pop().replace('.html', '') });
     else if (/\.pdf$/i.test(href)) track('file_download', { file_name: href.split('/').pop() });
   });
+
+  // View-only sample viewer: opens a screenshot full size, with no download link
+  var viewer = document.getElementById('sample-viewer');
+  if (viewer) {
+    var vImg = viewer.querySelector('img');
+    var vCap = viewer.querySelector('figcaption');
+    var vLast = null;
+    function closeViewer() {
+      if (viewer.hidden) return;
+      viewer.hidden = true;
+      document.body.classList.remove('modal-open');
+      if (vLast && vLast.focus) vLast.focus({ preventScroll: true });
+    }
+    document.querySelectorAll('[data-view]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        vLast = btn;
+        vImg.src = btn.getAttribute('data-view');
+        vImg.alt = (btn.querySelector('img') || {}).alt || '';
+        vCap.textContent = btn.getAttribute('data-caption') || '';
+        viewer.hidden = false;
+        document.body.classList.add('modal-open');
+        viewer.querySelector('.viewer-close').focus({ preventScroll: true });
+        track('sample_view', { sample_name: 'data-management-sheet' });
+      });
+    });
+    viewer.querySelector('.viewer-close').addEventListener('click', closeViewer);
+    viewer.addEventListener('click', function (e) { if (e.target === viewer) closeViewer(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeViewer(); });
+    // Discourage saving: no right-click menu or dragging on the preview image
+    vImg.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    vImg.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  }
 })();

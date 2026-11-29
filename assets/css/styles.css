@@ -865,3 +865,13 @@ body::before, body::after { display: none; }
 /* Front page background like mairetini.online: skyscraper photo with a light tint, see-through navy panel */
 .hero.hb { background: linear-gradient(rgba(20, 24, 28, .10), rgba(20, 24, 28, .10)), url("../img/hero-mairetini.jpg?v=2") center 60% / cover no-repeat, #0A3256; }
 .hb-panel { background: rgba(11, 27, 63, .78); }
+
+/* View-only sample card and full-size viewer */
+button.sample-link { width: 100%; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: zoom-in; }
+.viewer { position: fixed; inset: 0; z-index: 400; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(10, 20, 35, .82); }
+.viewer[hidden] { display: none; }
+.viewer-box { margin: 0; max-width: min(1600px, 100%); max-height: 100%; display: flex; flex-direction: column; gap: 10px; }
+.viewer-box img { max-width: 100%; max-height: calc(100svh - 110px); object-fit: contain; background: #fff; box-shadow: 0 20px 60px rgba(0, 0, 0, .5); user-select: none; -webkit-user-drag: none; -webkit-touch-callout: none; }
+.viewer-box figcaption { color: #fff; font-size: 14px; line-height: 1.5; text-align: center; }
+.viewer-close { position: absolute; top: 14px; right: 14px; display: grid; place-items: center; width: 44px; height: 44px; background: #fff; color: var(--ink); border: 0; cursor: pointer; }
+.viewer-close:hover { background: var(--brown); color: #fff; }
