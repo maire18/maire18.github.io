@@ -624,3 +624,5 @@ body::before, body::after { display: none; }
   .pf-ic { display: none; }
   .pf-side { gap: 6px; padding-top: 10px; padding-bottom: 10px; }
 }
+/* Skills folders use the same navy as Services */
+.folder-grid--skills { --f-back: var(--blue); --f-select: var(--blue); --f-tint: rgba(10, 50, 86, .08); }
