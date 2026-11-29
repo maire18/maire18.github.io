@@ -521,3 +521,51 @@ body::before, body::after { display: none; }
 .pop-talk img { flex: 1; width: 100%; min-height: 180px; max-height: 360px; margin-top: 20px; object-fit: cover; }
 .modal-call { background: var(--brown); }
 @media (max-width: 819px) { .pop-talk { display: none; } }
+/* ================= Pop-up fits one screen on every device ================= */
+.modal { padding: 8px; align-items: center; }
+.modal-box { max-height: calc(100svh - 16px); }
+.modal-head { padding: clamp(8px, 1.8vh, 18px) clamp(12px, 2vw, 24px); gap: 10px; }
+.modal-head h2 { font-size: clamp(15px, 2.4vh, 22px); }
+.modal-close { width: 36px; height: 36px; }
+.modal-form { padding: clamp(10px, 2.2vh, 24px) clamp(12px, 2vw, 24px); gap: clamp(6px, 1.1vh, 12px); }
+.modal-lead { font-size: clamp(13px, 1.9vh, 17px); line-height: 1.4; margin-bottom: 0; }
+.modal-form input:not(.hp), .modal-form select, .modal-form textarea { padding: clamp(7px, 1.3vh, 14px) 14px; font-size: 16px; }
+.modal-form textarea { min-height: 0; height: clamp(56px, 11vh, 120px); }
+.modal-form .btn { min-height: clamp(40px, 5.4vh, 48px); }
+.modal-form .form-status { min-height: 0; margin: 0; }
+.modal-note { font-size: 12px; }
+.pop-talk { padding: clamp(14px, 2.8vh, 28px) 28px clamp(12px, 2.4vh, 24px); }
+.pop-talk-title { font-size: clamp(20px, 3.4vh, 34px); }
+.pop-talk-text { margin-top: clamp(6px, 1.2vh, 12px); font-size: clamp(13px, 1.9vh, 15.5px); }
+.pop-talk img { min-height: 0; max-height: clamp(90px, 30vh, 360px); margin-top: clamp(10px, 2vh, 20px); }
+.modal-call, .modal-mail { padding: clamp(8px, 1.5vh, 18px) 14px; gap: 12px; }
+.modal-call strong, .modal-mail strong { font-size: clamp(16px, 2.4vh, 22px); }
+.modal-call, .modal-mail { font-size: clamp(14px, 2vh, 18px); }
+.modal-call-icon { width: clamp(32px, 5vh, 48px); height: clamp(32px, 5vh, 48px); }
+.modal-call-icon svg { width: 60%; height: 60%; }
+
+@media (max-width: 819px) {
+  .modal-side { display: grid; grid-template-columns: 1fr 1fr; }
+  .modal-call, .modal-mail { flex-direction: column; justify-content: center; text-align: center; gap: 4px; padding: 8px 6px; font-size: 12.5px; }
+  .modal-call strong, .modal-mail strong { font-size: 14px; }
+  .modal-call-icon { display: none; }
+  .modal-mail span:last-child { word-break: break-all; }
+}
+@media (max-width: 819px) and (max-height: 700px) {
+  .modal-lead { display: none; }
+  .modal-note { display: none; }
+}
+#contact .contact-list .profile-link { color: var(--ink); }
+#contact .contact-list .profile-link:hover { color: var(--blue); border-color: #fff; }
+
+/* Contact form fits one screen on phones too */
+@media (max-width: 899px) {
+  .contact-form { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; padding: 16px; }
+  .contact-form > :not(div:nth-of-type(1)):not(div:nth-of-type(2)) { grid-column: 1 / -1; }
+  .contact-form .field { margin-bottom: 10px; }
+  .contact-form .field label { margin-bottom: 4px; font-size: 13px; }
+  .contact-form input:not(.hp), .contact-form select, .contact-form textarea { padding: 9px 12px; }
+  .contact-form textarea { min-height: 0; height: clamp(70px, 14vh, 120px); }
+  .contact-form .form-status { min-height: 0; margin-top: 6px; }
+  #contact .contact-grid { padding: 16px 12px; }
+}
