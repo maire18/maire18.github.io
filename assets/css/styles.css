@@ -629,3 +629,6 @@ body::before, body::after { display: none; }
 
 /* Pop-up photo fills the space between the text and the contact tiles */
 @media (min-width: 820px) { .pf-side img { flex: 1 1 0; height: auto; min-height: clamp(140px, 30vh, 320px); } .pf-direct { margin-top: 0; } }
+
+/* Services: 12 folders, four per row on larger screens */
+@media (min-width: 980px) { .folder-grid--services { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
