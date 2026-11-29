@@ -804,3 +804,9 @@ body::before, body::after { display: none; }
 .sample-link:hover .sample-tag { background: #fff; color: var(--blue); border-color: var(--blue); }
 @media (min-width: 900px) and (max-height: 820px) { .sample-tag { padding: 4px 12px; font-size: 13px; } .sample-cat { font-size: 13px; margin-top: 2px; } .sample-info { padding-top: 8px; } .sample-info h3 { font-size: 16px; } .browser-bar { font-size: 13px; } #projects .section-intro { font-size: 14px; } }
 @media (min-width: 900px) and (max-height: 700px) { #projects .section-intro { display: none; } .browser img { height: 13vh; } }
+
+/* Work: four cards per row on wide screens */
+@media (min-width: 1100px) { .sample-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2.4vh, 26px) 20px; } }
+
+@media (min-width: 900px) { .sample-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2.4vh, 26px) clamp(12px, 1.6vw, 20px); } }
+@media (min-width: 900px) and (max-width: 1199px) { .sample-tag { padding: 3px 8px; font-size: 12px; } .sample-info h3 { font-size: 15px; } .browser-bar { font-size: 12px; padding: 0 10px; } }

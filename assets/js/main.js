@@ -170,7 +170,7 @@
       } else {
         var p = document.createElement('p');
         p.className = 'folder-text';
-        p.textContent = content.textContent;
+        p.innerHTML = content.innerHTML; // our own markup, so example links stay clickable
         panelBody.appendChild(p);
       }
     }
