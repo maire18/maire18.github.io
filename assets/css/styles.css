@@ -626,3 +626,6 @@ body::before, body::after { display: none; }
 }
 /* Skills folders use the same navy as Services */
 .folder-grid--skills { --f-back: var(--blue); --f-select: var(--blue); --f-tint: rgba(10, 50, 86, .08); }
+
+/* Pop-up photo fills the space between the text and the contact tiles */
+@media (min-width: 820px) { .pf-side img { flex: 1 1 0; height: auto; min-height: clamp(140px, 30vh, 320px); } .pf-direct { margin-top: 0; } }
